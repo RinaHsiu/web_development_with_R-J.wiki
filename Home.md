@@ -26,4 +26,39 @@ try to choose a time where you just sit down and do coding. keep doing that for 
 think of the internet as a long wire that connects computers together!
 client => Internet service provider(e.g. BT, EE) => Domain Name system
 
+---
+
+# Day 2 07/09/25
+
+## Udemy
+
+### Code files
+
+there are 3 types of code files:
+- HTML </>
+- CSS {...}
+- JS </>
+but why have all three? 
+
+think of it this way, you are building a house.
+- HTML would be the bricks that make the house
+- CSS would be the paint and decorations of the house
+- JS would be the electricity and water and the other functions of the house that makes it ok to live in.
+or
+- HTML is the human body though not alive
+- CSS is the clothing and makeup that we wear to look prettier
+- JS would be life
+it is the same in programing! take google for example,
+- HTML is the home page
+- CSS is the color and design
+- JS is the functions that allows you to search and click buttons
+
+### How to get the most out of courses?
+
+**1. the 10 mins rule**
+instead of coding with the tutorial, just watched for 10 mins and try to understand the code and then try to recreate that code.
+
+**2. Don't skip lessons**
+
+
 
