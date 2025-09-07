@@ -12,7 +12,8 @@ in this repo, we are going to be learning about web development!
 - the 12 rules of coding is 12 different rules that Angela has made for us!
 - we will learn 1 every lesson
 
-###Rule 1: Trick your Brain with the 20 minutes rule
+###Rule 1: Trick your Brain with the 20 minutes rule###
+
 **step 1: Task Switching**
 task switching is a <ins>very hard</ins> thing to do! Why should I stop watching TV do to coding?
 
