@@ -8,7 +8,7 @@ in this repo, we are going to be learning about web development!
 - it is run by Dr Angela Yu who is going to teach us
 - Lets Go!
 
-##the 12 rules of Coding
+## the 12 rules of Coding
 - the 12 rules of coding is 12 different rules that Angela has made for us!
 - we will learn 1 every lesson
 
@@ -59,6 +59,51 @@ it is the same in programing! take google for example,
 instead of coding with the tutorial, just watched for 10 mins and try to understand the code and then try to recreate that code.
 
 **2. Don't skip lessons**
+skipping lessons could mean you miss out on some important imformation and could get stuck.
 
+### How to get help when your stuck?
+getting stuck is natural in coding! Everyone gets stuck, even the best programers! 
 
+1. ask google or ai
+2. go to Q&A section
+   how to ask
+      - what did you expect
+      - what actually happened
+      - screenshot of you code
+      - screen shot of the debugging console
 
+---
+
+# Day 3 12/09/25
+
+## Udemy
+
+### HTML 
+
+**The Heading element**
+there are only <ins>6 heading</ins>. H1 to H6
+
+<h1>Hello World!</h1>
+
+h1 is the tag and the whole thing is the element
+- don't have more than <ins>one</ins>h1
+- don't skip levels
+
+**Paragraph element**
+<p>This is a paragraph</p>
+
+without the paragraph element, everything will just look like this:
+
+this is a paragraph this is a paragraph this is a paragraph
+bad right?
+
+with it though, it will look like this:
+
+this is a paragraph
+
+this is a paragraph
+
+Lorem Ipsum - place holder text
+when you are making a website, you don't have time to write what you actually want so we use Lorem Ipsum as a place holder. it will generate latin text that looks like a real paragraph. for more fun things, go to Bro Ipsum or Pirate Ipsum!
+
+---
