@@ -84,13 +84,14 @@ getting stuck is natural in coding! Everyone gets stuck, even the best programer
 there are only <ins>6 heading</ins>. H1 to H6
 
 <h1>Hello World!</h1>
+<h6>Hello World!</h6>
 
 h1 is the tag and the whole thing is the element
-- don't have more than <ins>one</ins>h1
+- don't have more than <ins>one</ins> h1
 - don't skip levels
 
 **Paragraph element**
-<p>This is a paragraph</p>
+<p> This is a paragraph </p>
 
 without the paragraph element, everything will just look like this:
 
