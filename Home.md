@@ -107,4 +107,14 @@ this is a paragraph
 Lorem Ipsum - place holder text
 when you are making a website, you don't have time to write what you actually want so we use Lorem Ipsum as a place holder. it will generate latin text that looks like a real paragraph. for more fun things, go to Bro Ipsum or Pirate Ipsum!
 
+### Vs Code
+this was also the first time I used Vs Code! Yay! it was really easy to understand and use
+
+## what are my feelings
+happy
+proud
+yay!
+
+## What's next?
+more!
 ---
